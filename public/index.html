@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Seat Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Movie Ticket Booking</h1>
+
+<button onclick="seedShow()">Seed Show</button>
+<button onclick="loadSeats()">Load / Refresh</button>
+
+<br><br>
+
+Show ID:
+<input id="showId" size="40">
+
+<br><br>
+
+Seat:
+<select id="seat"></select>
+
+<br><br>
+
+Name:
+<input id="name">
+
+<br><br>
+
+<button onclick="holdSeat()">Checkout (Hold)</button>
+<button onclick="confirmSeat()">Payment</button>
+
+<p id="status"></p>
+
+<h3>Seats</h3>
+<div id="seats"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

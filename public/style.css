@@ -1,0 +1,20 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+#seats {
+  display: grid;
+  grid-template-columns: repeat(6, 80px);
+  gap: 10px;
+}
+
+.seat {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid black;
+}
+
+.AVAILABLE { background: lightgreen; }
+.HELD { background: orange; }
+.BOOKED { background: red; color: white; }
